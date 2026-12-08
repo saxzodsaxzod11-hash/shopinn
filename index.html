@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SNEAKERZONE — STEP INTO YOUR STYLE</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="logo">SNEAKER<span>ZONE</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Asosiy menyu">
+        <a href="#top" class="active">Home</a>
+        <a href="#catalog">Shop</a>
+        <a href="#catalog" data-quick-filter="new">New Arrivals</a>
+        <a href="#catalog" data-quick-filter="sale">Sale</a>
+        <a href="#footer">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="pill-btn" id="openCartBtn">
+          <span>Savatcha</span>
+          <span class="badge-count" id="cartCount">0</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menyu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-tag">SNEAKERZONE • 2026 COLLECTION</span>
+          <h1 class="hero-title">STEP INTO YOUR <span>STYLE</span></h1>
+          <p class="hero-desc">
+            Discover Premium Sneakers — har kuni kiyish, sport va ko‘cha uslubi uchun eng sara krossovkalar.
+          </p>
+          <div class="hero-btns">
+            <a href="#catalog" class="btn btn-primary">Shop Now</a>
+            <a href="#catalog" class="btn btn-outline">Explore Collection</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+            alt="SNEAKERZONE premium krossovka"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <span class="section-tag">Katalog</span>
+            <h2 class="section-title">Krossovkalar</h2>
+          </div>
+
+          <div class="controls">
+            <input
+              type="search"
+              id="searchInput"
+              class="input"
+              placeholder="Model yoki brend qidirish..."
+              aria-label="Krossovka qidirish"
+            />
+            <select id="brandFilter" class="input" aria-label="Brend bo‘yicha filtr">
+              <option value="all">Barcha brendlar</option>
+              <option value="Nike">Nike</option>
+              <option value="Adidas">Adidas</option>
+              <option value="Jordan">Jordan</option>
+              <option value="New Balance">New Balance</option>
+              <option value="Puma">Puma</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#top" class="logo">SNEAKER<span>ZONE</span></a>
+        <p class="muted">Premium streetwear va krossovkalar do‘koni.</p>
+      </div>
+      <div class="footer-links">
+        <a href="tel:+998880494882" class="btn btn-outline">+998880494882</a>
+        <a href="https://t.me/shukhratovich_21" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Telegram
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Savatcha modal oynasi -->
+  <div class="modal" id="cartModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Savatcha</h3>
+        <button type="button" class="close-btn" id="closeCartBtn" aria-label="Yopish">✕</button>
+      </div>
+
+      <div id="cartList" class="cart-list"></div>
+
+      <div class="modal-foot">
+        <div class="total-line">
+          <span>Jami:</span>
+          <strong id="cartTotal">0 so‘m</strong>
+        </div>
+        <button type="button" class="btn btn-primary btn-full" id="checkoutBtn">
+          Buyurtma berish
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
